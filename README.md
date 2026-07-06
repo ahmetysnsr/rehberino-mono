@@ -84,17 +84,12 @@ rehberino-mono/
    }
    ```
 
-3. **Apply Database Migrations:**
-   Ensure your PostgreSQL instance is running, then apply the migrations to generate the database schema:
-   ```bash
-   dotnet ef database update --project Rehberio.Infrastructure --startup-project Rehberio.API
-   ```
-
-4. **Run the Project:**
+3. **Apply Database Migrations & Startup:**
+   The backend automatically applies EF database migrations on startup. Ensure your PostgreSQL server is active, and launch the project:
    ```bash
    dotnet run --project Rehberio.API
    ```
-   The backend API will start running. You can access the Interactive Swagger documentation at: `http://localhost:5000/swagger` (or the HTTPS port configured in your launch settings).
+   The backend API will start running and automatically create the database schema. You can access the Interactive Swagger documentation at: `http://localhost:5000/swagger`.
 
 ---
 
@@ -121,6 +116,24 @@ rehberino-mono/
    npm run dev
    ```
    Open your browser and navigate to `http://localhost:5173`.
+
+---
+
+### 3. Seeding Mock Data (Highly Recommended)
+
+When you first launch the project, the database will be empty. To seed the database with mock tours, reviews, guides, and users to instantly preview and test the platform:
+
+1. Launch both the backend API and frontend client.
+2. Go to the backend Swagger documentation at `http://localhost:5000/swagger`.
+3. Locate the **`Seed`** controller section.
+4. Execute the `POST /api/Seed/reset-and-seed-all` endpoint.
+5. This drops any old schema, recreates the tables, and seeds the database with:
+   - Languages (English, Turkish, German)
+   - 5 Tour Organizers (Guides and Companies)
+   - 10 Customers
+   - 10 Active Tours populated with high-quality stock image URLs
+   - Mock bookings and reviews.
+6. **Default Login Credentials:** All seeded users are configured with the password **`Sifre.123!`**. You can inspect the seeded accounts using Swagger or directly via your PostgreSQL client.
 
 ---
 
