@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Rehberio.API/Rehberio.API.csproj" />
+  <Project Path="Rehberio.Application/Rehberio.Application.csproj" />
+  <Project Path="Rehberio.Domain/Rehberio.Domain.csproj" />
+  <Project Path="Rehberio.Infrastructure/Rehberio.Infrastructure.csproj" />
+</Solution>

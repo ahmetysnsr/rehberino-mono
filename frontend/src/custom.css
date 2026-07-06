@@ -1,0 +1,333 @@
+/* Premium Design Overrides */
+:root {
+    --brand-gradient: linear-gradient(45deg, #FF6B6B, #9C36B5);
+    --brand-primary: #9C36B5;
+    --brand-secondary: #FF6B6B;
+}
+
+
+/* Typography Overrides */
+body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Global Smooth Theme & Element Transitions */
+html, body, #root, .mantine-AppShell-root, 
+.mantine-AppShell-header, .mantine-AppShell-main, .mantine-AppShell-footer,
+.mantine-Card-root, .mantine-Text-root, .mantine-Title-root, 
+.mantine-Group-root, .mantine-Box-root, .mantine-ActionIcon-root {
+    transition: background-color 0.15s ease-out, color 0.15s ease-out, border-color 0.15s ease-out, box-shadow 0.15s ease-out !important;
+}
+
+/* AppShell background contrast */
+.mantine-AppShell-main {
+    background-color: #f4f6f8 !important;
+}
+[data-mantine-color-scheme='dark'] .mantine-AppShell-main {
+    background-color: #121315 !important;
+}
+
+/* Glassy Header */
+.mantine-AppShell-header {
+    background: rgba(255, 255, 255, 0.8) !important;
+    backdrop-filter: blur(16px) !important;
+    -webkit-backdrop-filter: blur(16px) !important;
+    border-bottom: 1px solid rgba(0,0,0,0.05) !important;
+}
+[data-mantine-color-scheme='dark'] .mantine-AppShell-header {
+    background: rgba(18, 19, 21, 0.8) !important;
+    border-bottom: 1px solid rgba(255,255,255,0.05) !important;
+}
+
+/* Tour Card Premium Styles */
+.tour-card {
+    background-color: #ffffff !important;
+    border: 1px solid rgba(0,0,0,0.04) !important;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04) !important;
+    transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.3s cubic-bezier(0.2, 0.8, 0.2, 1) !important;
+}
+
+[data-mantine-color-scheme='dark'] .tour-card {
+    background-color: #1c1d21 !important;
+    border: 1px solid rgba(255,255,255,0.06) !important;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4) !important;
+}
+
+.tour-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 30px rgba(0, 0, 0, 0.08) !important;
+}
+
+[data-mantine-color-scheme='dark'] .tour-card:hover {
+    box-shadow: 0 16px 30px rgba(0, 0, 0, 0.7) !important;
+}
+
+.tour-card-img-wrapper {
+    overflow: hidden;
+    position: relative;
+    border-radius: var(--mantine-radius-md) var(--mantine-radius-md) 0 0;
+}
+
+.tour-card-img-wrapper img {
+    transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1) !important;
+}
+
+.tour-card:hover .tour-card-img-wrapper img {
+    transform: scale(1.06) !important;
+}
+
+/* Glassmorphism for Search */
+.glass-search {
+    background: rgba(255, 255, 255, 0.2) !important;
+    backdrop-filter: blur(12px) !important;
+    -webkit-backdrop-filter: blur(12px) !important;
+    border: 1px solid rgba(255, 255, 255, 0.4) !important;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1) !important;
+}
+
+.glass-search input {
+    color: white !important;
+}
+
+.glass-search input::placeholder {
+    color: rgba(255, 255, 255, 0.8) !important;
+}
+
+/* Brand Gradient Utilities */
+.text-gradient {
+    background: var(--brand-gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.bg-gradient {
+    background: var(--brand-gradient) !important;
+}
+
+/* Global Button Enhancements */
+.mantine-Button-root {
+    transition: transform 0.2s ease, box-shadow 0.2s ease !important;
+}
+
+.mantine-Button-root:active {
+    transform: scale(0.97);
+}
+
+/* Force gradient on primary buttons if they don't have it */
+.mantine-Button-filled[data-variant="filled"] {
+    background: var(--brand-gradient) !important;
+    border: none !important;
+}
+
+.mantine-Button-filled:hover {
+    filter: brightness(1.1);
+    box-shadow: 0 4px 15px rgba(156, 54, 181, 0.3) !important;
+}
+
+/* ActionIcons with brand color */
+.mantine-ActionIcon-filled {
+    background: var(--brand-gradient) !important;
+}
+
+/* Premium Navigation Links */
+.nav-link {
+    font-weight: 600;
+    font-size: 14px;
+    color: var(--mantine-color-text);
+    transition: color 0.2s ease, border-color 0.2s ease;
+    border-bottom: 2px solid transparent;
+    padding-bottom: 4px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.nav-link:hover {
+    color: var(--brand-primary) !important;
+}
+
+.nav-link.active {
+    color: var(--brand-primary) !important;
+    border-bottom-color: var(--brand-primary) !important;
+}
+
+[data-mantine-color-scheme='dark'] .nav-link:hover {
+    color: #c772e0 !important;
+}
+
+[data-mantine-color-scheme='dark'] .nav-link.active {
+    color: #c772e0 !important;
+    border-bottom-color: #c772e0 !important;
+}
+
+/* About Page Statistics Theme Styling */
+.about-stats-box {
+    background-color: var(--mantine-color-gray-0);
+    border-top: 1px solid var(--mantine-color-default-border);
+    border-bottom: 1px solid var(--mantine-color-default-border);
+}
+
+[data-mantine-color-scheme='dark'] .about-stats-box {
+    background-color: var(--mantine-color-dark-8);
+}
+
+.notification-item-hover:hover {
+    background-color: var(--mantine-color-gray-0) !important;
+}
+[data-mantine-color-scheme='dark'] .notification-item-hover:hover {
+    background-color: var(--mantine-color-dark-6) !important;
+}
+
+/* Glassy Sticky Search Bar to match Header */
+.glass-sticky-search {
+    background: rgba(255, 255, 255, 0.8) !important;
+    backdrop-filter: blur(16px) !important;
+    -webkit-backdrop-filter: blur(16px) !important;
+    border-bottom: 1px solid rgba(0,0,0,0.05) !important;
+}
+[data-mantine-color-scheme='dark'] .glass-sticky-search {
+    background: rgba(18, 19, 21, 0.8) !important;
+    border-bottom: 1px solid rgba(255,255,255,0.05) !important;
+}
+
+/* Remove border between header and sticky search bar */
+.mantine-AppShell-header.no-header-border {
+    border-bottom: none !important;
+}
+[data-mantine-color-scheme='dark'] .mantine-AppShell-header.no-header-border {
+    border-bottom: none !important;
+}
+
+/* Responsive Header Sticky Search */
+.header-search-container {
+    position: absolute;
+    left: 16px;
+    right: 16px; /* spans full width on mobile when everything else is hidden */
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+@media (min-width: 768px) {
+    .header-search-container {
+        left: 50%;
+        right: auto;
+        transform: translate(-50%, -50%);
+        width: 100%;
+        max-width: 400px;
+    }
+}
+
+@media (max-width: 767px) {
+    .hide-logo-mobile {
+        display: none !important;
+    }
+    .hide-actions-mobile {
+        display: none !important;
+    }
+}
+
+/* Premium Homepage Enhancements */
+
+/* Breathing background zoom animation */
+.hero-background-zoom {
+    animation: zoomBackground 24s ease-in-out infinite alternate;
+}
+
+@keyframes zoomBackground {
+    0% { transform: scale(1); }
+    100% { transform: scale(1.08); }
+}
+
+/* Why Choose Us & Guide Cards hover effects */
+.feature-card-hover, .guide-card-hover {
+    transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.3s cubic-bezier(0.2, 0.8, 0.2, 1), border-color 0.3s ease !important;
+}
+
+.feature-card-hover:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 30px rgba(156, 54, 181, 0.06) !important;
+    border-color: rgba(156, 54, 181, 0.2) !important;
+}
+
+.guide-card-hover:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 30px rgba(156, 54, 181, 0.08) !important;
+    border-color: rgba(156, 54, 181, 0.25) !important;
+}
+
+/* Zoom effect on guide profile image */
+.guide-card-hover img {
+    transition: transform 0.4s cubic-bezier(0.2, 0.8, 0.2, 1) !important;
+}
+
+.guide-card-hover:hover img {
+    transform: scale(1.08);
+}
+
+/* Call To Action layout adjustments for smaller screens */
+@media (max-width: 767px) {
+    .cta-flex-wrap {
+        flex-direction: column !important;
+        text-align: center;
+        gap: 24px;
+    }
+    .cta-btn-container {
+        width: 100%;
+    }
+    .cta-btn-container a {
+        width: 100%;
+    }
+}
+
+.cta-button-hover {
+    transition: transform 0.2s ease, box-shadow 0.2s ease !important;
+}
+
+.cta-button-hover:hover {
+    transform: translateY(-2px) scale(1.02) !important;
+    box-shadow: 0 8px 20px rgba(255,255,255,0.3) !important;
+}
+
+/* Tour Card Overlay styling */
+.tour-card-overlay {
+    transition: transform 0.4s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.4s cubic-bezier(0.2, 0.8, 0.2, 1) !important;
+}
+
+.tour-card-overlay:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25) !important;
+}
+
+.tour-card-overlay:hover .tour-card-overlay-img {
+    transform: scale(1.08) !important;
+}
+
+/* Testimonials Section styling */
+.testimonials-section {
+    background: linear-gradient(135deg, rgba(156, 54, 181, 0.03) 0%, rgba(103, 58, 183, 0.03) 100%);
+    border-radius: 24px;
+    border: 1px solid rgba(156, 54, 181, 0.05);
+}
+
+.testimonial-card {
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 16px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+[data-mantine-color-scheme='dark'] .testimonial-card {
+    background: rgba(26, 27, 30, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.testimonial-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 24px rgba(156, 54, 181, 0.06);
+}
+
+
+
+
